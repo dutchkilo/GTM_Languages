@@ -28,7 +28,6 @@
         <script src="js/qgis2web_expressions.js"></script>
         <script src="js/leaflet.js"></script>
         <script src="js/L.Control.Layers.Tree.min.js"></script>
-        <script src="js/multi-style-layer.js"></script>
         <script src="js/leaflet.rotatedMarker.js"></script>
         <script src="js/leaflet.pattern.js"></script>
         <script src="js/leaflet-hash.js"></script>
@@ -38,9 +37,9 @@
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
         <script src="data/Ladino_1.js"></script>
-        <script src="data/ZonaMultiLingueIxcan_2.js"></script>
-        <script src="data/Xinka_3.js"></script>
-        <script src="data/Uspanteko_4.js"></script>
+        <script src="data/Xinka_2.js"></script>
+        <script src="data/Uspanteko_3.js"></script>
+        <script src="data/Trietnico_4.js"></script>
         <script src="data/Tzutujil_5.js"></script>
         <script src="data/Tektiteko_6.js"></script>
         <script src="data/Sipakapense_7.js"></script>
@@ -49,23 +48,23 @@
         <script src="data/Qanjobal_10.js"></script>
         <script src="data/Poqomchi_11.js"></script>
         <script src="data/Poqomam_12.js"></script>
-        <script src="data/OrtoIdioma_13.js"></script>
-        <script src="data/Mam_14.js"></script>
-        <script src="data/Lagos_15.js"></script>
-        <script src="data/Kaqchikel_16.js"></script>
-        <script src="data/Kiche_17.js"></script>
-        <script src="data/Xela_18.js"></script>
-        <script src="data/Jakaltek_19.js"></script>
-        <script src="data/Ixil_20.js"></script>
-        <script src="data/Garifuna_21.js"></script>
-        <script src="data/Chuj_22.js"></script>
-        <script src="data/Chalchiteko_23.js"></script>
-        <script src="data/Chorti_24.js"></script>
-        <script src="data/Bientnico_25.js"></script>
-        <script src="data/Awakateko_26.js"></script>
-        <script src="data/Akateko_27.js"></script>
-        <script src="data/Achi_28.js"></script>
-        <script src="data/NationalParks_29.js"></script>
+        <script src="data/NationalParks_13.js"></script>
+        <script src="data/OrtoIdioma_14.js"></script>
+        <script src="data/Mam_15.js"></script>
+        <script src="data/Lagos_16.js"></script>
+        <script src="data/Kaqchikel_17.js"></script>
+        <script src="data/Kiche_18.js"></script>
+        <script src="data/Xela_19.js"></script>
+        <script src="data/Jakaltek_20.js"></script>
+        <script src="data/Ixil_21.js"></script>
+        <script src="data/Garifuna_22.js"></script>
+        <script src="data/Chuj_23.js"></script>
+        <script src="data/Chalchiteko_24.js"></script>
+        <script src="data/Chorti_25.js"></script>
+        <script src="data/Bientnico_26.js"></script>
+        <script src="data/Awakateko_27.js"></script>
+        <script src="data/Akateko_28.js"></script>
+        <script src="data/Achi_29.js"></script>
         <script src="data/GTMAdmin0_30.js"></script>
         <script>
         var map = L.map('map', {
@@ -220,7 +219,7 @@
         });
         bounds_group.addLayer(layer_Ladino_1);
         map.addLayer(layer_Ladino_1);
-        function pop_ZonaMultiLingueIxcan_2(feature, layer) {
+        function pop_Xinka_2(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -233,67 +232,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        var pattern_ZonaMultiLingueIxcan_2_0 = new L.StripePattern({
-            weight: 0.3,
-            spaceWeight: 2.6,
-            color: '#000000',
-            opacity: 1.0,
-            spaceOpacity: 0,
-            angle: 315
-        });
-        pattern_ZonaMultiLingueIxcan_2_0.addTo(map);
-        function style_ZonaMultiLingueIxcan_2_0() {
+        function style_Xinka_2_0() {
             return {
-                pane: 'pane_ZonaMultiLingueIxcan_2',
-                stroke: false,
-                fillOpacity: 1,
-                fillPattern: pattern_ZonaMultiLingueIxcan_2_0,
-                interactive: true,
-            }
-        }
-        function style_ZonaMultiLingueIxcan_2_1() {
-            return {
-                pane: 'pane_ZonaMultiLingueIxcan_2',
-                opacity: 1,
-                color: 'rgba(0,0,0,1.0)',
-                dashArray: '',
-                lineCap: 'round',
-                lineJoin: 'round',
-                weight: 2.0,
-                fillOpacity: 0,
-                interactive: true,
-            }
-        }
-        map.createPane('pane_ZonaMultiLingueIxcan_2');
-        map.getPane('pane_ZonaMultiLingueIxcan_2').style.zIndex = 402;
-        map.getPane('pane_ZonaMultiLingueIxcan_2').style['mix-blend-mode'] = 'normal';
-        var layer_ZonaMultiLingueIxcan_2 = new L.geoJson.multiStyle(json_ZonaMultiLingueIxcan_2, {
-            attribution: '',
-            interactive: true,
-            dataVar: 'json_ZonaMultiLingueIxcan_2',
-            layerName: 'layer_ZonaMultiLingueIxcan_2',
-            pane: 'pane_ZonaMultiLingueIxcan_2',
-            onEachFeature: pop_ZonaMultiLingueIxcan_2,
-            styles: [style_ZonaMultiLingueIxcan_2_0,style_ZonaMultiLingueIxcan_2_1,]
-        });
-        bounds_group.addLayer(layer_ZonaMultiLingueIxcan_2);
-        map.addLayer(layer_ZonaMultiLingueIxcan_2);
-        function pop_Xinka_3(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-
-        function style_Xinka_3_0() {
-            return {
-                pane: 'pane_Xinka_3',
+                pane: 'pane_Xinka_2',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -306,21 +247,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Xinka_3');
-        map.getPane('pane_Xinka_3').style.zIndex = 403;
-        map.getPane('pane_Xinka_3').style['mix-blend-mode'] = 'normal';
-        var layer_Xinka_3 = new L.geoJson(json_Xinka_3, {
+        map.createPane('pane_Xinka_2');
+        map.getPane('pane_Xinka_2').style.zIndex = 402;
+        map.getPane('pane_Xinka_2').style['mix-blend-mode'] = 'normal';
+        var layer_Xinka_2 = new L.geoJson(json_Xinka_2, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Xinka_3',
-            layerName: 'layer_Xinka_3',
-            pane: 'pane_Xinka_3',
-            onEachFeature: pop_Xinka_3,
-            style: style_Xinka_3_0,
+            dataVar: 'json_Xinka_2',
+            layerName: 'layer_Xinka_2',
+            pane: 'pane_Xinka_2',
+            onEachFeature: pop_Xinka_2,
+            style: style_Xinka_2_0,
         });
-        bounds_group.addLayer(layer_Xinka_3);
-        map.addLayer(layer_Xinka_3);
-        function pop_Uspanteko_4(feature, layer) {
+        bounds_group.addLayer(layer_Xinka_2);
+        map.addLayer(layer_Xinka_2);
+        function pop_Uspanteko_3(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -333,9 +274,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Uspanteko_4_0() {
+        function style_Uspanteko_3_0() {
             return {
-                pane: 'pane_Uspanteko_4',
+                pane: 'pane_Uspanteko_3',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -348,20 +289,62 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Uspanteko_4');
-        map.getPane('pane_Uspanteko_4').style.zIndex = 404;
-        map.getPane('pane_Uspanteko_4').style['mix-blend-mode'] = 'normal';
-        var layer_Uspanteko_4 = new L.geoJson(json_Uspanteko_4, {
+        map.createPane('pane_Uspanteko_3');
+        map.getPane('pane_Uspanteko_3').style.zIndex = 403;
+        map.getPane('pane_Uspanteko_3').style['mix-blend-mode'] = 'normal';
+        var layer_Uspanteko_3 = new L.geoJson(json_Uspanteko_3, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Uspanteko_4',
-            layerName: 'layer_Uspanteko_4',
-            pane: 'pane_Uspanteko_4',
-            onEachFeature: pop_Uspanteko_4,
-            style: style_Uspanteko_4_0,
+            dataVar: 'json_Uspanteko_3',
+            layerName: 'layer_Uspanteko_3',
+            pane: 'pane_Uspanteko_3',
+            onEachFeature: pop_Uspanteko_3,
+            style: style_Uspanteko_3_0,
         });
-        bounds_group.addLayer(layer_Uspanteko_4);
-        map.addLayer(layer_Uspanteko_4);
+        bounds_group.addLayer(layer_Uspanteko_3);
+        map.addLayer(layer_Uspanteko_3);
+        function pop_Trietnico_4(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid_1'] !== null ? autolinker.link(String(feature.properties['fid_1']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Trietnico_4_0() {
+            return {
+                pane: 'pane_Trietnico_4',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(133,182,111,1.0)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Trietnico_4');
+        map.getPane('pane_Trietnico_4').style.zIndex = 404;
+        map.getPane('pane_Trietnico_4').style['mix-blend-mode'] = 'normal';
+        var layer_Trietnico_4 = new L.geoJson(json_Trietnico_4, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Trietnico_4',
+            layerName: 'layer_Trietnico_4',
+            pane: 'pane_Trietnico_4',
+            onEachFeature: pop_Trietnico_4,
+            style: style_Trietnico_4_0,
+        });
+        bounds_group.addLayer(layer_Trietnico_4);
+        map.addLayer(layer_Trietnico_4);
         function pop_Tzutujil_5(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
@@ -698,7 +681,49 @@
         });
         bounds_group.addLayer(layer_Poqomam_12);
         map.addLayer(layer_Poqomam_12);
-        function pop_OrtoIdioma_13(feature, layer) {
+        function pop_NationalParks_13(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_NationalParks_13_0() {
+            return {
+                pane: 'pane_NationalParks_13',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(190,178,151,1.0)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_NationalParks_13');
+        map.getPane('pane_NationalParks_13').style.zIndex = 413;
+        map.getPane('pane_NationalParks_13').style['mix-blend-mode'] = 'normal';
+        var layer_NationalParks_13 = new L.geoJson(json_NationalParks_13, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_NationalParks_13',
+            layerName: 'layer_NationalParks_13',
+            pane: 'pane_NationalParks_13',
+            onEachFeature: pop_NationalParks_13,
+            style: style_NationalParks_13_0,
+        });
+        bounds_group.addLayer(layer_NationalParks_13);
+        map.addLayer(layer_NationalParks_13);
+        function pop_OrtoIdioma_14(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['fid_1'] !== null ? autolinker.link(String(feature.properties['fid_1']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -714,9 +739,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_OrtoIdioma_13_0() {
+        function style_OrtoIdioma_14_0() {
             return {
-                pane: 'pane_OrtoIdioma_13',
+                pane: 'pane_OrtoIdioma_14',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -729,21 +754,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_OrtoIdioma_13');
-        map.getPane('pane_OrtoIdioma_13').style.zIndex = 413;
-        map.getPane('pane_OrtoIdioma_13').style['mix-blend-mode'] = 'normal';
-        var layer_OrtoIdioma_13 = new L.geoJson(json_OrtoIdioma_13, {
+        map.createPane('pane_OrtoIdioma_14');
+        map.getPane('pane_OrtoIdioma_14').style.zIndex = 414;
+        map.getPane('pane_OrtoIdioma_14').style['mix-blend-mode'] = 'normal';
+        var layer_OrtoIdioma_14 = new L.geoJson(json_OrtoIdioma_14, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_OrtoIdioma_13',
-            layerName: 'layer_OrtoIdioma_13',
-            pane: 'pane_OrtoIdioma_13',
-            onEachFeature: pop_OrtoIdioma_13,
-            style: style_OrtoIdioma_13_0,
+            dataVar: 'json_OrtoIdioma_14',
+            layerName: 'layer_OrtoIdioma_14',
+            pane: 'pane_OrtoIdioma_14',
+            onEachFeature: pop_OrtoIdioma_14,
+            style: style_OrtoIdioma_14_0,
         });
-        bounds_group.addLayer(layer_OrtoIdioma_13);
-        map.addLayer(layer_OrtoIdioma_13);
-        function pop_Mam_14(feature, layer) {
+        bounds_group.addLayer(layer_OrtoIdioma_14);
+        map.addLayer(layer_OrtoIdioma_14);
+        function pop_Mam_15(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -756,9 +781,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Mam_14_0() {
+        function style_Mam_15_0() {
             return {
-                pane: 'pane_Mam_14',
+                pane: 'pane_Mam_15',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -771,21 +796,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Mam_14');
-        map.getPane('pane_Mam_14').style.zIndex = 414;
-        map.getPane('pane_Mam_14').style['mix-blend-mode'] = 'normal';
-        var layer_Mam_14 = new L.geoJson(json_Mam_14, {
+        map.createPane('pane_Mam_15');
+        map.getPane('pane_Mam_15').style.zIndex = 415;
+        map.getPane('pane_Mam_15').style['mix-blend-mode'] = 'normal';
+        var layer_Mam_15 = new L.geoJson(json_Mam_15, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Mam_14',
-            layerName: 'layer_Mam_14',
-            pane: 'pane_Mam_14',
-            onEachFeature: pop_Mam_14,
-            style: style_Mam_14_0,
+            dataVar: 'json_Mam_15',
+            layerName: 'layer_Mam_15',
+            pane: 'pane_Mam_15',
+            onEachFeature: pop_Mam_15,
+            style: style_Mam_15_0,
         });
-        bounds_group.addLayer(layer_Mam_14);
-        map.addLayer(layer_Mam_14);
-        function pop_Lagos_15(feature, layer) {
+        bounds_group.addLayer(layer_Mam_15);
+        map.addLayer(layer_Mam_15);
+        function pop_Lagos_16(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -798,9 +823,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Lagos_15_0() {
+        function style_Lagos_16_0() {
             return {
-                pane: 'pane_Lagos_15',
+                pane: 'pane_Lagos_16',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -813,21 +838,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Lagos_15');
-        map.getPane('pane_Lagos_15').style.zIndex = 415;
-        map.getPane('pane_Lagos_15').style['mix-blend-mode'] = 'normal';
-        var layer_Lagos_15 = new L.geoJson(json_Lagos_15, {
+        map.createPane('pane_Lagos_16');
+        map.getPane('pane_Lagos_16').style.zIndex = 416;
+        map.getPane('pane_Lagos_16').style['mix-blend-mode'] = 'normal';
+        var layer_Lagos_16 = new L.geoJson(json_Lagos_16, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Lagos_15',
-            layerName: 'layer_Lagos_15',
-            pane: 'pane_Lagos_15',
-            onEachFeature: pop_Lagos_15,
-            style: style_Lagos_15_0,
+            dataVar: 'json_Lagos_16',
+            layerName: 'layer_Lagos_16',
+            pane: 'pane_Lagos_16',
+            onEachFeature: pop_Lagos_16,
+            style: style_Lagos_16_0,
         });
-        bounds_group.addLayer(layer_Lagos_15);
-        map.addLayer(layer_Lagos_15);
-        function pop_Kaqchikel_16(feature, layer) {
+        bounds_group.addLayer(layer_Lagos_16);
+        map.addLayer(layer_Lagos_16);
+        function pop_Kaqchikel_17(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -840,9 +865,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Kaqchikel_16_0() {
+        function style_Kaqchikel_17_0() {
             return {
-                pane: 'pane_Kaqchikel_16',
+                pane: 'pane_Kaqchikel_17',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -855,24 +880,25 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Kaqchikel_16');
-        map.getPane('pane_Kaqchikel_16').style.zIndex = 416;
-        map.getPane('pane_Kaqchikel_16').style['mix-blend-mode'] = 'normal';
-        var layer_Kaqchikel_16 = new L.geoJson(json_Kaqchikel_16, {
+        map.createPane('pane_Kaqchikel_17');
+        map.getPane('pane_Kaqchikel_17').style.zIndex = 417;
+        map.getPane('pane_Kaqchikel_17').style['mix-blend-mode'] = 'normal';
+        var layer_Kaqchikel_17 = new L.geoJson(json_Kaqchikel_17, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Kaqchikel_16',
-            layerName: 'layer_Kaqchikel_16',
-            pane: 'pane_Kaqchikel_16',
-            onEachFeature: pop_Kaqchikel_16,
-            style: style_Kaqchikel_16_0,
+            dataVar: 'json_Kaqchikel_17',
+            layerName: 'layer_Kaqchikel_17',
+            pane: 'pane_Kaqchikel_17',
+            onEachFeature: pop_Kaqchikel_17,
+            style: style_Kaqchikel_17_0,
         });
-        bounds_group.addLayer(layer_Kaqchikel_16);
-        map.addLayer(layer_Kaqchikel_16);
-        function pop_Kiche_17(feature, layer) {
+        bounds_group.addLayer(layer_Kaqchikel_17);
+        map.addLayer(layer_Kaqchikel_17);
+        function pop_Kiche_18(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <th scope="row">Name</th>\
+                        <td>' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -882,9 +908,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Kiche_17_0() {
+        function style_Kiche_18_0() {
             return {
-                pane: 'pane_Kiche_17',
+                pane: 'pane_Kiche_18',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -897,24 +923,25 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Kiche_17');
-        map.getPane('pane_Kiche_17').style.zIndex = 417;
-        map.getPane('pane_Kiche_17').style['mix-blend-mode'] = 'normal';
-        var layer_Kiche_17 = new L.geoJson(json_Kiche_17, {
+        map.createPane('pane_Kiche_18');
+        map.getPane('pane_Kiche_18').style.zIndex = 418;
+        map.getPane('pane_Kiche_18').style['mix-blend-mode'] = 'normal';
+        var layer_Kiche_18 = new L.geoJson(json_Kiche_18, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Kiche_17',
-            layerName: 'layer_Kiche_17',
-            pane: 'pane_Kiche_17',
-            onEachFeature: pop_Kiche_17,
-            style: style_Kiche_17_0,
+            dataVar: 'json_Kiche_18',
+            layerName: 'layer_Kiche_18',
+            pane: 'pane_Kiche_18',
+            onEachFeature: pop_Kiche_18,
+            style: style_Kiche_18_0,
         });
-        bounds_group.addLayer(layer_Kiche_17);
-        map.addLayer(layer_Kiche_17);
-        function pop_Xela_18(feature, layer) {
+        bounds_group.addLayer(layer_Kiche_18);
+        map.addLayer(layer_Kiche_18);
+        function pop_Xela_19(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <th scope="row">Name</th>\
+                        <td>' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -924,9 +951,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Xela_18_0() {
+        function style_Xela_19_0() {
             return {
-                pane: 'pane_Xela_18',
+                pane: 'pane_Xela_19',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -939,24 +966,36 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Xela_18');
-        map.getPane('pane_Xela_18').style.zIndex = 418;
-        map.getPane('pane_Xela_18').style['mix-blend-mode'] = 'normal';
-        var layer_Xela_18 = new L.geoJson(json_Xela_18, {
+        map.createPane('pane_Xela_19');
+        map.getPane('pane_Xela_19').style.zIndex = 419;
+        map.getPane('pane_Xela_19').style['mix-blend-mode'] = 'normal';
+        var layer_Xela_19 = new L.geoJson(json_Xela_19, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Xela_18',
-            layerName: 'layer_Xela_18',
-            pane: 'pane_Xela_18',
-            onEachFeature: pop_Xela_18,
-            style: style_Xela_18_0,
+            dataVar: 'json_Xela_19',
+            layerName: 'layer_Xela_19',
+            pane: 'pane_Xela_19',
+            onEachFeature: pop_Xela_19,
+            style: style_Xela_19_0,
         });
-        bounds_group.addLayer(layer_Xela_18);
-        map.addLayer(layer_Xela_18);
-        function pop_Jakaltek_19(feature, layer) {
+        bounds_group.addLayer(layer_Xela_19);
+        map.addLayer(layer_Xela_19);
+        function pop_Jakaltek_20(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Color'] !== null ? autolinker.link(String(feature.properties['Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Hex_code'] !== null ? autolinker.link(String(feature.properties['Hex_code']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['font_sze'] !== null ? autolinker.link(String(feature.properties['font_sze']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['shp_size'] !== null ? autolinker.link(String(feature.properties['shp_size']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -966,9 +1005,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Jakaltek_19_0() {
+        function style_Jakaltek_20_0() {
             return {
-                pane: 'pane_Jakaltek_19',
+                pane: 'pane_Jakaltek_20',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -981,24 +1020,25 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Jakaltek_19');
-        map.getPane('pane_Jakaltek_19').style.zIndex = 419;
-        map.getPane('pane_Jakaltek_19').style['mix-blend-mode'] = 'normal';
-        var layer_Jakaltek_19 = new L.geoJson(json_Jakaltek_19, {
+        map.createPane('pane_Jakaltek_20');
+        map.getPane('pane_Jakaltek_20').style.zIndex = 420;
+        map.getPane('pane_Jakaltek_20').style['mix-blend-mode'] = 'normal';
+        var layer_Jakaltek_20 = new L.geoJson(json_Jakaltek_20, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Jakaltek_19',
-            layerName: 'layer_Jakaltek_19',
-            pane: 'pane_Jakaltek_19',
-            onEachFeature: pop_Jakaltek_19,
-            style: style_Jakaltek_19_0,
+            dataVar: 'json_Jakaltek_20',
+            layerName: 'layer_Jakaltek_20',
+            pane: 'pane_Jakaltek_20',
+            onEachFeature: pop_Jakaltek_20,
+            style: style_Jakaltek_20_0,
         });
-        bounds_group.addLayer(layer_Jakaltek_19);
-        map.addLayer(layer_Jakaltek_19);
-        function pop_Ixil_20(feature, layer) {
+        bounds_group.addLayer(layer_Jakaltek_20);
+        map.addLayer(layer_Jakaltek_20);
+        function pop_Ixil_21(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <th scope="row">Name</th>\
+                        <td>' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -1008,9 +1048,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Ixil_20_0() {
+        function style_Ixil_21_0() {
             return {
-                pane: 'pane_Ixil_20',
+                pane: 'pane_Ixil_21',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1023,21 +1063,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Ixil_20');
-        map.getPane('pane_Ixil_20').style.zIndex = 420;
-        map.getPane('pane_Ixil_20').style['mix-blend-mode'] = 'normal';
-        var layer_Ixil_20 = new L.geoJson(json_Ixil_20, {
+        map.createPane('pane_Ixil_21');
+        map.getPane('pane_Ixil_21').style.zIndex = 421;
+        map.getPane('pane_Ixil_21').style['mix-blend-mode'] = 'normal';
+        var layer_Ixil_21 = new L.geoJson(json_Ixil_21, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Ixil_20',
-            layerName: 'layer_Ixil_20',
-            pane: 'pane_Ixil_20',
-            onEachFeature: pop_Ixil_20,
-            style: style_Ixil_20_0,
+            dataVar: 'json_Ixil_21',
+            layerName: 'layer_Ixil_21',
+            pane: 'pane_Ixil_21',
+            onEachFeature: pop_Ixil_21,
+            style: style_Ixil_21_0,
         });
-        bounds_group.addLayer(layer_Ixil_20);
-        map.addLayer(layer_Ixil_20);
-        function pop_Garifuna_21(feature, layer) {
+        bounds_group.addLayer(layer_Ixil_21);
+        map.addLayer(layer_Ixil_21);
+        function pop_Garifuna_22(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1050,9 +1090,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Garifuna_21_0() {
+        function style_Garifuna_22_0() {
             return {
-                pane: 'pane_Garifuna_21',
+                pane: 'pane_Garifuna_22',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1065,21 +1105,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Garifuna_21');
-        map.getPane('pane_Garifuna_21').style.zIndex = 421;
-        map.getPane('pane_Garifuna_21').style['mix-blend-mode'] = 'normal';
-        var layer_Garifuna_21 = new L.geoJson(json_Garifuna_21, {
+        map.createPane('pane_Garifuna_22');
+        map.getPane('pane_Garifuna_22').style.zIndex = 422;
+        map.getPane('pane_Garifuna_22').style['mix-blend-mode'] = 'normal';
+        var layer_Garifuna_22 = new L.geoJson(json_Garifuna_22, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Garifuna_21',
-            layerName: 'layer_Garifuna_21',
-            pane: 'pane_Garifuna_21',
-            onEachFeature: pop_Garifuna_21,
-            style: style_Garifuna_21_0,
+            dataVar: 'json_Garifuna_22',
+            layerName: 'layer_Garifuna_22',
+            pane: 'pane_Garifuna_22',
+            onEachFeature: pop_Garifuna_22,
+            style: style_Garifuna_22_0,
         });
-        bounds_group.addLayer(layer_Garifuna_21);
-        map.addLayer(layer_Garifuna_21);
-        function pop_Chuj_22(feature, layer) {
+        bounds_group.addLayer(layer_Garifuna_22);
+        map.addLayer(layer_Garifuna_22);
+        function pop_Chuj_23(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1092,9 +1132,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Chuj_22_0() {
+        function style_Chuj_23_0() {
             return {
-                pane: 'pane_Chuj_22',
+                pane: 'pane_Chuj_23',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1107,21 +1147,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Chuj_22');
-        map.getPane('pane_Chuj_22').style.zIndex = 422;
-        map.getPane('pane_Chuj_22').style['mix-blend-mode'] = 'normal';
-        var layer_Chuj_22 = new L.geoJson(json_Chuj_22, {
+        map.createPane('pane_Chuj_23');
+        map.getPane('pane_Chuj_23').style.zIndex = 423;
+        map.getPane('pane_Chuj_23').style['mix-blend-mode'] = 'normal';
+        var layer_Chuj_23 = new L.geoJson(json_Chuj_23, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Chuj_22',
-            layerName: 'layer_Chuj_22',
-            pane: 'pane_Chuj_22',
-            onEachFeature: pop_Chuj_22,
-            style: style_Chuj_22_0,
+            dataVar: 'json_Chuj_23',
+            layerName: 'layer_Chuj_23',
+            pane: 'pane_Chuj_23',
+            onEachFeature: pop_Chuj_23,
+            style: style_Chuj_23_0,
         });
-        bounds_group.addLayer(layer_Chuj_22);
-        map.addLayer(layer_Chuj_22);
-        function pop_Chalchiteko_23(feature, layer) {
+        bounds_group.addLayer(layer_Chuj_23);
+        map.addLayer(layer_Chuj_23);
+        function pop_Chalchiteko_24(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1134,9 +1174,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Chalchiteko_23_0() {
+        function style_Chalchiteko_24_0() {
             return {
-                pane: 'pane_Chalchiteko_23',
+                pane: 'pane_Chalchiteko_24',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1149,21 +1189,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Chalchiteko_23');
-        map.getPane('pane_Chalchiteko_23').style.zIndex = 423;
-        map.getPane('pane_Chalchiteko_23').style['mix-blend-mode'] = 'normal';
-        var layer_Chalchiteko_23 = new L.geoJson(json_Chalchiteko_23, {
+        map.createPane('pane_Chalchiteko_24');
+        map.getPane('pane_Chalchiteko_24').style.zIndex = 424;
+        map.getPane('pane_Chalchiteko_24').style['mix-blend-mode'] = 'normal';
+        var layer_Chalchiteko_24 = new L.geoJson(json_Chalchiteko_24, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Chalchiteko_23',
-            layerName: 'layer_Chalchiteko_23',
-            pane: 'pane_Chalchiteko_23',
-            onEachFeature: pop_Chalchiteko_23,
-            style: style_Chalchiteko_23_0,
+            dataVar: 'json_Chalchiteko_24',
+            layerName: 'layer_Chalchiteko_24',
+            pane: 'pane_Chalchiteko_24',
+            onEachFeature: pop_Chalchiteko_24,
+            style: style_Chalchiteko_24_0,
         });
-        bounds_group.addLayer(layer_Chalchiteko_23);
-        map.addLayer(layer_Chalchiteko_23);
-        function pop_Chorti_24(feature, layer) {
+        bounds_group.addLayer(layer_Chalchiteko_24);
+        map.addLayer(layer_Chalchiteko_24);
+        function pop_Chorti_25(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1176,9 +1216,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Chorti_24_0() {
+        function style_Chorti_25_0() {
             return {
-                pane: 'pane_Chorti_24',
+                pane: 'pane_Chorti_25',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1191,21 +1231,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Chorti_24');
-        map.getPane('pane_Chorti_24').style.zIndex = 424;
-        map.getPane('pane_Chorti_24').style['mix-blend-mode'] = 'normal';
-        var layer_Chorti_24 = new L.geoJson(json_Chorti_24, {
+        map.createPane('pane_Chorti_25');
+        map.getPane('pane_Chorti_25').style.zIndex = 425;
+        map.getPane('pane_Chorti_25').style['mix-blend-mode'] = 'normal';
+        var layer_Chorti_25 = new L.geoJson(json_Chorti_25, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Chorti_24',
-            layerName: 'layer_Chorti_24',
-            pane: 'pane_Chorti_24',
-            onEachFeature: pop_Chorti_24,
-            style: style_Chorti_24_0,
+            dataVar: 'json_Chorti_25',
+            layerName: 'layer_Chorti_25',
+            pane: 'pane_Chorti_25',
+            onEachFeature: pop_Chorti_25,
+            style: style_Chorti_25_0,
         });
-        bounds_group.addLayer(layer_Chorti_24);
-        map.addLayer(layer_Chorti_24);
-        function pop_Bientnico_25(feature, layer) {
+        bounds_group.addLayer(layer_Chorti_25);
+        map.addLayer(layer_Chorti_25);
+        function pop_Bientnico_26(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1218,9 +1258,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Bientnico_25_0() {
+        function style_Bientnico_26_0() {
             return {
-                pane: 'pane_Bientnico_25',
+                pane: 'pane_Bientnico_26',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1233,21 +1273,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Bientnico_25');
-        map.getPane('pane_Bientnico_25').style.zIndex = 425;
-        map.getPane('pane_Bientnico_25').style['mix-blend-mode'] = 'normal';
-        var layer_Bientnico_25 = new L.geoJson(json_Bientnico_25, {
+        map.createPane('pane_Bientnico_26');
+        map.getPane('pane_Bientnico_26').style.zIndex = 426;
+        map.getPane('pane_Bientnico_26').style['mix-blend-mode'] = 'normal';
+        var layer_Bientnico_26 = new L.geoJson(json_Bientnico_26, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Bientnico_25',
-            layerName: 'layer_Bientnico_25',
-            pane: 'pane_Bientnico_25',
-            onEachFeature: pop_Bientnico_25,
-            style: style_Bientnico_25_0,
+            dataVar: 'json_Bientnico_26',
+            layerName: 'layer_Bientnico_26',
+            pane: 'pane_Bientnico_26',
+            onEachFeature: pop_Bientnico_26,
+            style: style_Bientnico_26_0,
         });
-        bounds_group.addLayer(layer_Bientnico_25);
-        map.addLayer(layer_Bientnico_25);
-        function pop_Awakateko_26(feature, layer) {
+        bounds_group.addLayer(layer_Bientnico_26);
+        map.addLayer(layer_Bientnico_26);
+        function pop_Awakateko_27(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1260,9 +1300,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Awakateko_26_0() {
+        function style_Awakateko_27_0() {
             return {
-                pane: 'pane_Awakateko_26',
+                pane: 'pane_Awakateko_27',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1275,21 +1315,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Awakateko_26');
-        map.getPane('pane_Awakateko_26').style.zIndex = 426;
-        map.getPane('pane_Awakateko_26').style['mix-blend-mode'] = 'normal';
-        var layer_Awakateko_26 = new L.geoJson(json_Awakateko_26, {
+        map.createPane('pane_Awakateko_27');
+        map.getPane('pane_Awakateko_27').style.zIndex = 427;
+        map.getPane('pane_Awakateko_27').style['mix-blend-mode'] = 'normal';
+        var layer_Awakateko_27 = new L.geoJson(json_Awakateko_27, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Awakateko_26',
-            layerName: 'layer_Awakateko_26',
-            pane: 'pane_Awakateko_26',
-            onEachFeature: pop_Awakateko_26,
-            style: style_Awakateko_26_0,
+            dataVar: 'json_Awakateko_27',
+            layerName: 'layer_Awakateko_27',
+            pane: 'pane_Awakateko_27',
+            onEachFeature: pop_Awakateko_27,
+            style: style_Awakateko_27_0,
         });
-        bounds_group.addLayer(layer_Awakateko_26);
-        map.addLayer(layer_Awakateko_26);
-        function pop_Akateko_27(feature, layer) {
+        bounds_group.addLayer(layer_Awakateko_27);
+        map.addLayer(layer_Awakateko_27);
+        function pop_Akateko_28(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1302,9 +1342,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Akateko_27_0() {
+        function style_Akateko_28_0() {
             return {
-                pane: 'pane_Akateko_27',
+                pane: 'pane_Akateko_28',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1317,21 +1357,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Akateko_27');
-        map.getPane('pane_Akateko_27').style.zIndex = 427;
-        map.getPane('pane_Akateko_27').style['mix-blend-mode'] = 'normal';
-        var layer_Akateko_27 = new L.geoJson(json_Akateko_27, {
+        map.createPane('pane_Akateko_28');
+        map.getPane('pane_Akateko_28').style.zIndex = 428;
+        map.getPane('pane_Akateko_28').style['mix-blend-mode'] = 'normal';
+        var layer_Akateko_28 = new L.geoJson(json_Akateko_28, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Akateko_27',
-            layerName: 'layer_Akateko_27',
-            pane: 'pane_Akateko_27',
-            onEachFeature: pop_Akateko_27,
-            style: style_Akateko_27_0,
+            dataVar: 'json_Akateko_28',
+            layerName: 'layer_Akateko_28',
+            pane: 'pane_Akateko_28',
+            onEachFeature: pop_Akateko_28,
+            style: style_Akateko_28_0,
         });
-        bounds_group.addLayer(layer_Akateko_27);
-        map.addLayer(layer_Akateko_27);
-        function pop_Achi_28(feature, layer) {
+        bounds_group.addLayer(layer_Akateko_28);
+        map.addLayer(layer_Akateko_28);
+        function pop_Achi_29(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1344,9 +1384,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Achi_28_0() {
+        function style_Achi_29_0() {
             return {
-                pane: 'pane_Achi_28',
+                pane: 'pane_Achi_29',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -1359,62 +1399,20 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Achi_28');
-        map.getPane('pane_Achi_28').style.zIndex = 428;
-        map.getPane('pane_Achi_28').style['mix-blend-mode'] = 'normal';
-        var layer_Achi_28 = new L.geoJson(json_Achi_28, {
+        map.createPane('pane_Achi_29');
+        map.getPane('pane_Achi_29').style.zIndex = 429;
+        map.getPane('pane_Achi_29').style['mix-blend-mode'] = 'normal';
+        var layer_Achi_29 = new L.geoJson(json_Achi_29, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Achi_28',
-            layerName: 'layer_Achi_28',
-            pane: 'pane_Achi_28',
-            onEachFeature: pop_Achi_28,
-            style: style_Achi_28_0,
+            dataVar: 'json_Achi_29',
+            layerName: 'layer_Achi_29',
+            pane: 'pane_Achi_29',
+            onEachFeature: pop_Achi_29,
+            style: style_Achi_29_0,
         });
-        bounds_group.addLayer(layer_Achi_28);
-        map.addLayer(layer_Achi_28);
-        function pop_NationalParks_29(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-
-        function style_NationalParks_29_0() {
-            return {
-                pane: 'pane_NationalParks_29',
-                opacity: 1,
-                color: 'rgba(35,35,35,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(190,178,151,1.0)',
-                interactive: true,
-            }
-        }
-        map.createPane('pane_NationalParks_29');
-        map.getPane('pane_NationalParks_29').style.zIndex = 429;
-        map.getPane('pane_NationalParks_29').style['mix-blend-mode'] = 'normal';
-        var layer_NationalParks_29 = new L.geoJson(json_NationalParks_29, {
-            attribution: '',
-            interactive: true,
-            dataVar: 'json_NationalParks_29',
-            layerName: 'layer_NationalParks_29',
-            pane: 'pane_NationalParks_29',
-            onEachFeature: pop_NationalParks_29,
-            style: style_NationalParks_29_0,
-        });
-        bounds_group.addLayer(layer_NationalParks_29);
-        map.addLayer(layer_NationalParks_29);
+        bounds_group.addLayer(layer_Achi_29);
+        map.addLayer(layer_Achi_29);
         function pop_GTMAdmin0_30(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
@@ -1508,23 +1506,23 @@
         map.addLayer(layer_GTMAdmin0_30);
         var overlaysTree = [
             {label: '<img src="legend/GTMAdmin0_30.png" /> GTM Admin 0', layer: layer_GTMAdmin0_30},
-            {label: '<img src="legend/NationalParks_29.png" /> National Parks', layer: layer_NationalParks_29},
-            {label: '<img src="legend/Achi_28.png" /> Achi', layer: layer_Achi_28},
-            {label: '<img src="legend/Akateko_27.png" /> Akateko', layer: layer_Akateko_27},
-            {label: '<img src="legend/Awakateko_26.png" /> Awakateko', layer: layer_Awakateko_26},
-            {label: '<img src="legend/Bientnico_25.png" /> Bientnico', layer: layer_Bientnico_25},
-            {label: '<img src="legend/Chorti_24.png" /> Ch\'orti\'', layer: layer_Chorti_24},
-            {label: '<img src="legend/Chalchiteko_23.png" /> Chalchiteko', layer: layer_Chalchiteko_23},
-            {label: '<img src="legend/Chuj_22.png" /> Chuj', layer: layer_Chuj_22},
-            {label: '<img src="legend/Garifuna_21.png" /> Garifuna', layer: layer_Garifuna_21},
-            {label: '<img src="legend/Ixil_20.png" /> Ixil', layer: layer_Ixil_20},
-            {label: '<img src="legend/Jakaltek_19.png" /> Jakaltek', layer: layer_Jakaltek_19},
-            {label: '<img src="legend/Xela_18.png" /> Xela', layer: layer_Xela_18},
-            {label: '<img src="legend/Kiche_17.png" /> K\'iche\'', layer: layer_Kiche_17},
-            {label: '<img src="legend/Kaqchikel_16.png" /> Kaqchikel', layer: layer_Kaqchikel_16},
-            {label: '<img src="legend/Lagos_15.png" /> Lagos', layer: layer_Lagos_15},
-            {label: '<img src="legend/Mam_14.png" /> Mam', layer: layer_Mam_14},
-            {label: '<img src="legend/OrtoIdioma_13.png" /> Orto Idioma', layer: layer_OrtoIdioma_13},
+            {label: '<img src="legend/Achi_29.png" /> Achi', layer: layer_Achi_29},
+            {label: '<img src="legend/Akateko_28.png" /> Akateko', layer: layer_Akateko_28},
+            {label: '<img src="legend/Awakateko_27.png" /> Awakateko', layer: layer_Awakateko_27},
+            {label: '<img src="legend/Bientnico_26.png" /> Bientnico', layer: layer_Bientnico_26},
+            {label: '<img src="legend/Chorti_25.png" /> Ch\'orti\'', layer: layer_Chorti_25},
+            {label: '<img src="legend/Chalchiteko_24.png" /> Chalchiteko', layer: layer_Chalchiteko_24},
+            {label: '<img src="legend/Chuj_23.png" /> Chuj', layer: layer_Chuj_23},
+            {label: '<img src="legend/Garifuna_22.png" /> Garifuna', layer: layer_Garifuna_22},
+            {label: '<img src="legend/Ixil_21.png" /> Ixil', layer: layer_Ixil_21},
+            {label: '<img src="legend/Jakaltek_20.png" /> Jakaltek', layer: layer_Jakaltek_20},
+            {label: '<img src="legend/Xela_19.png" /> Xela', layer: layer_Xela_19},
+            {label: '<img src="legend/Kiche_18.png" /> K\'iche\'', layer: layer_Kiche_18},
+            {label: '<img src="legend/Kaqchikel_17.png" /> Kaqchikel', layer: layer_Kaqchikel_17},
+            {label: '<img src="legend/Lagos_16.png" /> Lagos', layer: layer_Lagos_16},
+            {label: '<img src="legend/Mam_15.png" /> Mam', layer: layer_Mam_15},
+            {label: '<img src="legend/OrtoIdioma_14.png" /> Orto Idioma', layer: layer_OrtoIdioma_14},
+            {label: '<img src="legend/NationalParks_13.png" /> National Parks', layer: layer_NationalParks_13},
             {label: '<img src="legend/Poqomam_12.png" /> Poqomam', layer: layer_Poqomam_12},
             {label: '<img src="legend/Poqomchi_11.png" /> Poqomchi\'', layer: layer_Poqomchi_11},
             {label: '<img src="legend/Qanjobal_10.png" /> Q\'anjob\'al', layer: layer_Qanjobal_10},
@@ -1533,9 +1531,9 @@
             {label: '<img src="legend/Sipakapense_7.png" /> Sipakapense', layer: layer_Sipakapense_7},
             {label: '<img src="legend/Tektiteko_6.png" /> Tektiteko', layer: layer_Tektiteko_6},
             {label: '<img src="legend/Tzutujil_5.png" /> Tz\'utujil', layer: layer_Tzutujil_5},
-            {label: '<img src="legend/Uspanteko_4.png" /> Uspanteko', layer: layer_Uspanteko_4},
-            {label: '<img src="legend/Xinka_3.png" /> Xinka', layer: layer_Xinka_3},
-            {label: '<img src="legend/ZonaMultiLingueIxcan_2.png" /> Zona Multi-Lingue Ixcan', layer: layer_ZonaMultiLingueIxcan_2},
+            {label: '<img src="legend/Trietnico_4.png" /> Trietnico', layer: layer_Trietnico_4},
+            {label: '<img src="legend/Uspanteko_3.png" /> Uspanteko', layer: layer_Uspanteko_3},
+            {label: '<img src="legend/Xinka_2.png" /> Xinka', layer: layer_Xinka_2},
             {label: '<img src="legend/Ladino_1.png" /> Ladino', layer: layer_Ladino_1},
             {label: "OpenStreetMap", layer: layer_OpenStreetMap_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
